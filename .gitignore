@@ -1,0 +1,6 @@
+dist/
+build/
+__pycache__/
+layer27.egg-info/
+*.pyc
+*.pyo
